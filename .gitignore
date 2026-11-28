@@ -1,2 +1,4 @@
 .env
 traces
+# Holds the analytics service's secrets (plausible.env); never tracked.
+plausible/
