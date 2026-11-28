@@ -17,7 +17,7 @@ services:
       - app
       - db
   db:
-    image: postgres:16.14
+    image: postgres:16.16
     # A SIGKILLed postgres restarts through crash recovery, which since PG15
     # discards the in-memory cumulative statistics -- so autovacuum forgets
     # every bulk import and the planner keeps stale estimates.  That cost this
